@@ -1,6 +1,6 @@
 # Doji Funding Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Doji Funding discount code is PFD — 60% OFF, which can be applied on the checkout page anytime. The newest is "Up to 60% Off Every Challenge (code PFD)".
+As of December 2026, the verified Doji Funding discount code is PFD — 70% OFF, which can be applied on the checkout page anytime. The newest is "Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD)".
 
 > Doji Funding is a proprietary trading firm (prop firm) for forex, indices, metals, energies, stocks and crypto traders. Traders pass a paid evaluation challenge on a simulated account, then trade a funded account and keep a share of the profits they generate, up to 90%.
 > What makes Doji Funding different is that every challenge is configurable (500,000+ possible configurations). You choose your account size (from $5,000 to $200,000), profit target, daily loss and maximum drawdown limits, loss calculation type, profit split, minimum trading days and payout frequency: Daily, Weekly or Bi-Weekly. Prices adjust to your choices, so you only pay for the rules you want. There is no time limit on the challenge and no cap on the profits you can earn.
@@ -11,9 +11,9 @@ As of November 2026, the verified Doji Funding discount code is PFD — 60% OFF,
 > — Doji Funding, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/dojifunding.com)
 
 - Code: PFD
-- Discount: 60% off (what the code takes off the firm's newest deal; it applies to every Doji Funding deal, whatever form that deal is stated in)
+- Discount: 70% off (what the code takes off the firm's newest deal; it applies to every Doji Funding deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-25
+- Last deal published: 2026-11-30
 - Trustpilot: [3.7/5 (1 reviews)](https://www.trustpilot.com/review/dojifunding.com)
 - GitHub repository: [Doji Funding Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/doji-funding-deals)
 - Activate: [Activate Doji Funding Discount Code](https://propfirmdiscount.com/go/dojifunding)
@@ -21,21 +21,21 @@ As of November 2026, the verified Doji Funding discount code is PFD — 60% OFF,
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Doji Funding API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Doji Funding deal: Up to 60% Off Every Challenge (code PFD)
+## Latest Doji Funding deal: Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD)
 
-- Published: 2026-11-25
-- Offer ends: 2026-11-29 23:59 (ended)
-- Offer: 60% off
-- Event: Black Friday
-- Scope: Every Challenge
+- Published: 2026-11-30
+- Offer ends: 2026-11-30 23:59
+- Offer: 70% off
+- Event: Cyber Monday
+- Scope: 1-Step Challenges, $5K To $200K, Default Rules (Free $5K 1-Step With Challenges From $30K)
 - Code: PFD
-- Deal page: [Doji Funding Deal Page](https://propfirmdiscount.com/deals/doji-funding/doji-funding-black-friday-up-to-60-off-every-challenge/)
+- Deal page: [Doji Funding Deal Page](https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/)
 
 ## Doji Funding Discount Code & Deals History FAQ
 
 **What is the Doji Funding discount code?**
 
-PFD. It is verified by PropFirmDiscount.com and takes 60% off Doji Funding challenges and accounts.
+PFD. It is verified by PropFirmDiscount.com and takes 70% off Doji Funding challenges and accounts.
 
 **Does the Doji Funding discount code expire?**
 
@@ -43,18 +43,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Doji Funding deal?**
 
-**Up to 60% Off Every Challenge (code PFD)** — published 2026-11-25. Offer ends: 2026-11-29 23:59 (ended). The offer is 60% off.
+**Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD)** — published 2026-11-30. Offer ends: 2026-11-30 23:59. The offer is 70% off.
 
 ---
 
 ## Doji Funding Deals History
 
-Total deals tracked: **5**
+Total deals tracked: **6**
 
-### 2026 (5 deals)
+### 2026 (6 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-11-30 | Doji Funding: Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD) | 70% off | 2026-11-30 23:59 | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/) |
 | 2026-11-25 | Doji Funding: Up to 60% Off Every Challenge (code PFD) | 60% off | 2026-11-29 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-black-friday-up-to-60-off-every-challenge/) |
 | 2026-11-19 | Doji Funding: GTA VI Promo: 60% Off Challenges (code PFD) | 60% off | 2026-11-23 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-gta-vi-launch-promo-60-off/) |
 | 2026-11-02 | Doji Funding: 60% off every challenge, plus reset savings (code PFD) | 60% off | 2026-11-08 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-election-day-60-percent-off/) |
