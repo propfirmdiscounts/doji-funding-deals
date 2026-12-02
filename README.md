@@ -24,7 +24,7 @@ As of December 2026, the verified Doji Funding discount code is PFD — 70% OFF,
 ## Latest Doji Funding deal: Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD)
 
 - Published: 2026-11-30
-- Offer ends: 2026-11-30 23:59
+- Offer ends: 2026-11-30 23:59 (ended)
 - Offer: 70% off
 - Event: Cyber Monday
 - Scope: 1-Step Challenges, $5K To $200K, Default Rules (Free $5K 1-Step With Challenges From $30K)
@@ -43,7 +43,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Doji Funding deal?**
 
-**Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD)** — published 2026-11-30. Offer ends: 2026-11-30 23:59. The offer is 70% off.
+**Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD)** — published 2026-11-30. Offer ends: 2026-11-30 23:59 (ended). The offer is 70% off.
 
 ---
 
@@ -55,7 +55,7 @@ Total deals tracked: **6**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-30 | Doji Funding: Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD) | 70% off | 2026-11-30 23:59 | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/) |
+| 2026-11-30 | Doji Funding: Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD) | 70% off | 2026-11-30 23:59 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/) |
 | 2026-11-25 | Doji Funding: Up to 60% Off Every Challenge (code PFD) | 60% off | 2026-11-29 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-black-friday-up-to-60-off-every-challenge/) |
 | 2026-11-19 | Doji Funding: GTA VI Promo: 60% Off Challenges (code PFD) | 60% off | 2026-11-23 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-gta-vi-launch-promo-60-off/) |
 | 2026-11-02 | Doji Funding: 60% off every challenge, plus reset savings (code PFD) | 60% off | 2026-11-08 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-election-day-60-percent-off/) |
