@@ -2,7 +2,11 @@
 
 As of December 2026, the verified Doji Funding discount code is PFD — 70% OFF, which can be applied on the checkout page anytime. The newest is "Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD)".
 
-> Configurable evaluations define Doji Funding, and this profile shows how they are built: company information, contact details, trader reviews and official regular fees by account type and size. The 1-Step Fast Track and 2-Step Classic routes let traders adjust profit target, drawdown limits, profit split and payout frequency across forex, indices, metals, energies, stocks and crypto, making the per-plan rules essential reading. Current deals and discount codes are listed on the separate Doji Funding deals page.
+> Doji Funding is a proprietary trading firm (prop firm) for forex, indices, metals, energies, stocks and crypto traders. Traders pass a paid evaluation challenge on a simulated account, then trade a funded account and keep a share of the profits they generate, up to 90%.
+> What makes Doji Funding different is that every challenge is configurable (500,000+ possible configurations). You choose your account size (from $5,000 to $200,000), profit target, daily loss and maximum drawdown limits, loss calculation type, profit split, minimum trading days and payout frequency: Daily, Weekly or Bi-Weekly. Prices adjust to your choices, so you only pay for the rules you want. There is no time limit on the challenge and no cap on the profits you can earn.
+> We keep trading rules clear and flexible. News trading and Expert Advisors are allowed, no stop-loss is required, and weekend and overnight holding is available as an option. Evaluation and funded accounts are simulated on real market data, and payouts are paid in real money.
+> Payouts are traceable and processed through trusted payment providers, with a reference number for every payout. Traders also earn Doji Coins on every lot traded, which can be redeemed for challenge discounts and profit split upgrades. Selected top performers may be invited to our Live Programme, which uses real capital.
+> Doji Funding is a trading name of Volatys Dynamics Ltd, incorporated in Gibraltar.
 >
 > — Doji Funding, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/dojifunding.com)
 
