@@ -1,6 +1,6 @@
 # Doji Perps Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Doji Perps discount code is PFD — 70% OFF, which can be applied on the checkout page anytime. The newest is "Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD)".
+As of December 2026, the verified Doji Perps discount code is PFD — 60% OFF, which can be applied on the checkout page anytime. The newest is "60% Off Every Challenge, Your Rules (code PFD)".
 
 > Doji Funding is a proprietary trading firm (prop firm) for forex, indices, metals, energies, stocks and crypto traders. Traders pass a paid evaluation challenge on a simulated account, then trade a funded account and keep a share of the profits they generate, up to 90%.
 > What makes Doji Funding different is that every challenge is configurable (500,000+ possible configurations). You choose your account size (from $5,000 to $200,000), profit target, daily loss and maximum drawdown limits, loss calculation type, profit split, minimum trading days and payout frequency: Daily, Weekly or Bi-Weekly. Prices adjust to your choices, so you only pay for the rules you want. There is no time limit on the challenge and no cap on the profits you can earn.
@@ -11,30 +11,29 @@ As of December 2026, the verified Doji Perps discount code is PFD — 70% OFF, w
 > — Doji Perps, in its own description on Trustpilot
 
 - Code: PFD
-- Discount: 70% off (what the code takes off the firm's newest deal; it applies to every Doji Perps deal, whatever form that deal is stated in)
+- Discount: 60% off (what the code takes off the firm's newest deal; it applies to every Doji Perps deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-30
+- Last deal published: 2026-12-28
 - GitHub repository: [Doji Perps Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/doji-funding-deals)
 - Activate: [Activate Doji Perps Discount Code](https://propfirmdiscount.com/go/dojifunding)
 - Firm page: [Doji Perps Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/doji-funding/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Doji Perps API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Doji Perps deal: Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD)
+## Latest Doji Perps deal: 60% Off Every Challenge, Your Rules (code PFD)
 
-- Published: 2026-11-30
-- Offer ends: 2026-11-30 23:59 (ended)
-- Offer: 70% off
-- Event: Cyber Monday
-- Scope: 1-Step Challenges, $5K To $200K, Default Rules (Free $5K 1-Step With Challenges From $30K)
+- Published: 2026-12-28
+- Offer ends: Limited time
+- Offer: 60% off
+- Scope: Every Challenge, 1-Step And 2-Step, Configurable Rules Included
 - Code: PFD
-- Deal page: [Doji Perps Deal Page](https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/)
+- Deal page: [Doji Perps Deal Page](https://propfirmdiscount.com/deals/doji-funding/doji-perps-60-off-every-challenge-your-rules/)
 
 ## Doji Perps Discount Code & Deals History FAQ
 
 **What is the Doji Perps discount code?**
 
-PFD. It is verified by PropFirmDiscount.com and takes 70% off Doji Perps challenges and accounts.
+PFD. It is verified by PropFirmDiscount.com and takes 60% off Doji Perps challenges and accounts.
 
 **Does the Doji Perps discount code expire?**
 
@@ -42,18 +41,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Doji Perps deal?**
 
-**Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD)** — published 2026-11-30. Offer ends: 2026-11-30 23:59 (ended). The offer is 70% off.
+**60% Off Every Challenge, Your Rules (code PFD)** — published 2026-12-28. Offer ends: Limited time. The offer is 60% off.
 
 ---
 
 ## Doji Perps Deals History
 
-Total deals tracked: **6**
+Total deals tracked: **7**
 
-### 2026 (6 deals)
+### 2026 (7 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-28 | Doji Perps: 60% Off Every Challenge, Your Rules (code PFD) | 60% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-perps-60-off-every-challenge-your-rules/) |
 | 2026-11-30 | Doji Perps: Up to 70% Off 1-Step Challenges, Cyber Monday (code PFD) | 70% off | 2026-11-30 23:59 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-cyber-monday-up-to-70-off-1-step/) |
 | 2026-11-25 | Doji Perps: Up to 60% Off Every Challenge (code PFD) | 60% off | 2026-11-29 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-black-friday-up-to-60-off-every-challenge/) |
 | 2026-11-19 | Doji Perps: GTA VI Promo: 60% Off Challenges (code PFD) | 60% off | 2026-11-23 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-gta-vi-launch-promo-60-off/) |
