@@ -1,5 +1,27 @@
 [
   {
+    "deal_id": 14518,
+    "title": "50% Off Every Challenge Until 9 January 2027 (code PFD)",
+    "offer_type": "coupon",
+    "discount_value": "50%",
+    "scope": [
+      "All Challenges, Configurable Rules, New Year 2027"
+    ],
+    "date_published": "2027-01-01",
+    "date_exp": "2027-01-09",
+    "event": "New Year's Eve",
+    "last_verified": "2027-01-01",
+    "post_url": "https://propfirmdiscount.com/deals/doji-funding/doji-perps-50-off-all-challenges-new-year-2027/",
+    "prop_firm": "Doji Perps",
+    "prop_firm_slug": "doji-funding",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/dojifunding",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/doji-funding/",
+    "code": "PFD",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 14503,
     "title": "50% Off Every Challenge for New Year 2027 (code PFD)",
     "offer_type": "coupon",

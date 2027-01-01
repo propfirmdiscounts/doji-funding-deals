@@ -1,6 +1,6 @@
 # Doji Perps Discount Code, Deals History & Dataset
 
-As of January 2027, the verified Doji Perps discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "50% Off Every Challenge for New Year 2027 (code PFD)".
+As of January 2027, the verified Doji Perps discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "50% Off Every Challenge Until 9 January 2027 (code PFD)".
 
 > Doji Funding is a proprietary trading firm (prop firm) for forex, indices, metals, energies, stocks and crypto traders. Traders pass a paid evaluation challenge on a simulated account, then trade a funded account and keep a share of the profits they generate, up to 90%.
 > What makes Doji Funding different is that every challenge is configurable (500,000+ possible configurations). You choose your account size (from $5,000 to $200,000), profit target, daily loss and maximum drawdown limits, loss calculation type, profit split, minimum trading days and payout frequency: Daily, Weekly or Bi-Weekly. Prices adjust to your choices, so you only pay for the rules you want. There is no time limit on the challenge and no cap on the profits you can earn.
@@ -13,22 +13,22 @@ As of January 2027, the verified Doji Perps discount code is PFD — 50% OFF, wh
 - Code: PFD
 - Discount: 50% off (what the code takes off the firm's newest deal; it applies to every Doji Perps deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-31
+- Last deal published: 2027-01-01
 - GitHub repository: [Doji Perps Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/doji-funding-deals)
 - Activate: [Activate Doji Perps Discount Code](https://propfirmdiscount.com/go/dojifunding)
 - Firm page: [Doji Perps Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/doji-funding/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Doji Perps API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Doji Perps deal: 50% Off Every Challenge for New Year 2027 (code PFD)
+## Latest Doji Perps deal: 50% Off Every Challenge Until 9 January 2027 (code PFD)
 
-- Published: 2026-12-31
-- Offer ends: 2027-01-09 18:00
+- Published: 2027-01-01
+- Offer ends: 2027-01-09
 - Offer: 50% off
 - Event: New Year's Eve
-- Scope: Every Challenge, New Year 2027
+- Scope: All Challenges, Configurable Rules, New Year 2027
 - Code: PFD
-- Deal page: [Doji Perps Deal Page](https://propfirmdiscount.com/deals/doji-funding/doji-perps-50-off-every-challenge-new-year/)
+- Deal page: [Doji Perps Deal Page](https://propfirmdiscount.com/deals/doji-funding/doji-perps-50-off-all-challenges-new-year-2027/)
 
 ## Doji Perps Discount Code & Deals History FAQ
 
@@ -42,13 +42,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Doji Perps deal?**
 
-**50% Off Every Challenge for New Year 2027 (code PFD)** — published 2026-12-31. Offer ends: 2027-01-09 18:00. The offer is 50% off.
+**50% Off Every Challenge Until 9 January 2027 (code PFD)** — published 2027-01-01. Offer ends: 2027-01-09. The offer is 50% off.
 
 ---
 
 ## Doji Perps Deals History
 
-Total deals tracked: **8**
+Total deals tracked: **9**
+
+### 2027 (1 deals)
+
+| Deal Date | Title | Discount | Expires | Event | Deal Link |
+|---|---|---|---|---|---|
+| 2027-01-01 | Doji Perps: 50% Off Every Challenge Until 9 January 2027 (code PFD) | 50% off | 2027-01-09 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-perps-50-off-all-challenges-new-year-2027/) |
 
 ### 2026 (8 deals)
 
